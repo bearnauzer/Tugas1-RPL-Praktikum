@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Web Page</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        img { 
+            width: 150px;
+            height: 150px;
+            margin-top: 15px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+            
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column; 
+        }
+
+        .contact-section {
+            max-width: 500px;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        label {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        input, textarea {
+            padding: 12px;
+            background-color: #222;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: white;
+            font-family: inherit;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="image">
+            <img src="Screenshot 2026-02-22 225409.png" alt="foto gweh">
+        </div>
+
+        <div class="header-section">
+            <h1>NAZWA ZELVEYRA MARTHIANA PUTRI</h1>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="bio-section">
+        <h3>Biodata</h3>
+        <p>Tempat, tanggal lahir: Bandung, 11 Desember 2005</p>
+        <p>Deskripsi: Saya adalah mahasiswi Sistem Informasi yang memiliki Minat
+            terhadap teknologi, analisis sistem, serta pengolahan data.
+        </p>
+        <p>Minat/hobi: Selain bidang teknis, saya memiliki minat terhadap bahasa dan kreativitas
+            yang membantu saya melihat permasalahan dari berbagai sudut pandang.
+        </p>
+    </div>
+
+    <hr>
+    
+    <h3>Riwayat Pendidikan</h3>
+    <div class="table-section">
+        <table border="1" cellpadding="10" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Jenjang</th>
+                    <th>Institusi</th>
+                    <th>Tahun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SMA</td>
+                    <td>SMAN 1 Padalarang</td>
+                    <td>2020-2023</td>
+                </tr>
+                <tr>
+                    <td>S1</td>
+                    <td>Institut Teknologi Nasional Bandung</td>
+                    <td>2024 - Sekarang</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <hr>
+
+    <div class="skills-section">
+        <h3>Keahlian</h3>
+        <ul>
+            <li>Analytical Thinking</li>
+            <li>Dasar Pemrograman</li>
+            <li>Manajemen data & Sistem Informasi</li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <div class="contact-section">
+        <h3>Hubungi Saya</h3>
+        <form action="">
+            <div class="form-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan"></textarea>
+            </div>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>
